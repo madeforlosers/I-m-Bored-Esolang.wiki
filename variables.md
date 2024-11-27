@@ -11,3 +11,5 @@ example:
 ad
 asQ
 ```
+
+`sk` resets a given variable to 0. 
