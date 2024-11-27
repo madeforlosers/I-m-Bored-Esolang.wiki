@@ -22,3 +22,21 @@ asw
 is correct. (no separation between arguments and the command they are for)
 
 whitespace is highly discouraged as its hard to find out where to put it in the code. 
+
+multiple argument example:
+
+correct:
+```
+afQmw
+```
+
+incorrect (all of these)
+```
+afQ m w
+afQm w
+afQ mw
+af Q mw
+af Q m w
+af Qm w
+af Qmw
+```
