@@ -1,0 +1,1 @@
+you use `ds` for input. it needs 1 argument, and that's the variable your input should go to.
